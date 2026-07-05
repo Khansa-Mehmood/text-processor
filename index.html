@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreText // Text Processor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Text Processor</h1>
+            <p>Enter your text to instantly analyze, auto-correct, and punctuate.</p>
+        </header>
+
+        <main class="main-content">
+            <section class="input-area">
+                <textarea id="textInput" placeholder="Type your sentence here... (e.g., 'i am a stydent of software enginering')"></textarea>
+                
+                <div class="button-group">
+                    <button id="processBtn" class="btn btn-primary">Process & Auto-Correct</button>
+                    <button id="saveBtn" class="btn btn-secondary" disabled>Save to File</button>
+                </div>
+            </section>
+
+            <section class="output-area">
+                <div class="results-grid">
+                    <div class="result-card">
+                        <span class="card-label">Vowels</span>
+                        <span id="vowelCount" class="card-value">0</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="card-label">Consonants</span>
+                        <span id="consonantCount" class="card-value">0</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="card-label">Digits</span>
+                        <span id="digitCount" class="card-value">0</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="card-label">Spaces</span>
+                        <span id="spaceCount" class="card-value">0</span>
+                    </div>
+                </div>
+
+                <div class="transformed-text-container">
+                    <div class="output-header">
+                        <h3>Processed Output</h3>
+                        <span id="correctionBadge" class="badge hidden">Auto-Corrected & Punctuated</span>
+                    </div>
+                    <div id="processedOutput" class="output-box" data-placeholder="Processed text will appear here..."></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
